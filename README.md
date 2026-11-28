@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme-escuro.svg">
-    <img src="./assets/readme-claro.svg" alt="Nicolas Almeida · Java Backend Developer · README" width="100%">
-  </picture>
+  <img src="./assets/readme-escuro.svg" alt="Nicolas Almeida · Java Backend Developer · README" width="100%">
 </p>
 
 <details>
