@@ -1,9 +1,9 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/capa-readme-escuro.png">
-    <img src="./assets/capa-readme-creme.png" alt="Nicolas Almeida · Java Backend Developer" width="100%">
-  </picture>
+  <img src="./assets/readme-escuro.svg" alt="Nicolas Almeida · Java Backend Developer · README" width="100%">
 </p>
+
+<details>
+<summary>Versão em texto (links clicáveis)</summary>
 
 # Hi, I'm Nicolas 👋
 
@@ -101,3 +101,5 @@ I document my development journey and share technical knowledge on my YouTube ch
 ## 🌱 Beyond the Code
 * 🌍 **Geopolitics:** Enthusiast and student of global dynamics.
 * 🗣️ **Languages:** Portuguese (Native), Spanish (Fluent), and English (Technical).
+
+</details>
