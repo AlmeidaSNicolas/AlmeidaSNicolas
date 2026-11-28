@@ -2,12 +2,6 @@
   <img src="./assets/readme-escuro.svg" alt="Nicolas Almeida · Java Backend Developer · README" width="100%">
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nicolas-almeida-/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-16140F?style=for-the-badge&logo=linkedin&logoColor=FF5470" alt="LinkedIn de Nicolas Almeida"></a>
-  <a href="https://nicolas-almeida.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-16140F?style=for-the-badge&logo=vercel&logoColor=FF5470" alt="Portfólio de Nicolas Almeida"></a>
-  <a href="https://www.youtube.com/@stackdoAlmeida" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/YouTube-16140F?style=for-the-badge&logo=youtube&logoColor=FF5470" alt="Stack do Almeida no YouTube"></a>
-</p>
-
 <details>
 <summary>Versão em texto (links clicáveis)</summary>
 
@@ -109,3 +103,9 @@ I document my development journey and share technical knowledge on my YouTube ch
 * 🗣️ **Languages:** Portuguese (Native), Spanish (Fluent), and English (Technical).
 
 </details>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nicolas-almeida-/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-16140F?style=for-the-badge&logo=linkedin&logoColor=FF5470" alt="LinkedIn de Nicolas Almeida"></a>
+  <a href="https://nicolas-almeida.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-16140F?style=for-the-badge&logo=vercel&logoColor=FF5470" alt="Portfólio de Nicolas Almeida"></a>
+  <a href="https://www.youtube.com/@stackdoAlmeida" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/YouTube-16140F?style=for-the-badge&logo=youtube&logoColor=FF5470" alt="Stack do Almeida no YouTube"></a>
+</p>
