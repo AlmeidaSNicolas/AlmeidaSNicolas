@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/capa-readme-escuro.png">
+    <img src="./assets/capa-readme-creme.png" alt="Nicolas Almeida · Java Backend Developer" width="100%">
+  </picture>
+</p>
+
 # Hi, I'm Nicolas 👋
 
 **Java Backend Developer · Spring Boot**
@@ -10,15 +17,6 @@ I'm a Brazilian developer based in Laredo, Cantabria, Spain. I spent 1.5 years a
 
 `Java 21` `Spring Boot` `Spring Data JPA` `PostgreSQL` `Flyway` `Testcontainers` `WireMock` `Docker` `GitHub Actions`
 
-- [x] Project setup, data model, migrations and CI
-- [x] `GET /api/projects` with per-language responses and standard error handling
-- [x] GitHub client that reads and validates each repo's `portfolio.json`
-- [x] Signed webhook endpoint (HMAC validation) with idempotent delivery handling
-- [x] Sync service that creates or updates a project from its repository
-- [x] Hide projects that lose the topic or the file, keeping the last valid version and the reason for the error
-- [x] Run the sync when a push arrives, recording each delivery as processed, ignored or failed
-- [x] Token-protected manual resync and listing order
-- [x] Deploy (Docker, Render + Neon, CD with GitHub Actions) and connect the portfolio
 
 ## 🚀 Featured Projects
 
