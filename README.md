@@ -4,7 +4,7 @@
 
 ---
 
-> **Backend Java · Spring Boot.** APIs REST con JPA, PostgreSQL, Flyway, tests y CI, tras 1,5 años de fullstack TypeScript. Trabajo AI-first con agentes de código y ahora profundizo en Spring Security.
+> **Backend Java · Spring Boot.** Creo soluciones que resuelven problemas reales. APIs REST con JPA, PostgreSQL, Flyway, tests y CI, tras 1,5 años de fullstack TypeScript. Trabajo AI-first con agentes de código y me dedico a mis proyectos personales y a crear contenido.
 
 <p>
   <a href="https://www.linkedin.com/in/nicolas-almeida-/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Nicolas Almeida"></a>
@@ -45,7 +45,7 @@
 
 ### About me
 
-**Java Backend Developer · Spring Boot.** REST APIs with JPA, PostgreSQL, Flyway, tests and CI, after 1.5 years as a fullstack TypeScript developer. I work AI-first with coding agents, and I'm currently going deeper into Spring Security. Based in Laredo, Cantabria (Spain).
+**Java Backend Developer · Spring Boot.** I build solutions that solve real problems. REST APIs with JPA, PostgreSQL, Flyway, tests and CI, after 1.5 years as a fullstack TypeScript developer. I work AI-first with coding agents and focus on my personal projects and creating content. Based in Laredo, Cantabria (Spain).
 
 ### Experience & Education
 
