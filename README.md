@@ -39,6 +39,12 @@
 <p align="center">
   <a href="https://github.com/AlmeidaSNicolas/portfoliosync-api"><img src="./assets/buttons/portfoliosync-codigo.svg" alt="PortfolioSync: ver código" width="16.6%"></a><a href="https://nicolas-almeida.vercel.app"><img src="./assets/buttons/portfoliosync-vivo.svg" alt="PortfolioSync: ver en vivo" width="16.6%"></a><a href="https://t.me/geopoliticaNews"><img src="./assets/buttons/geopolitica-canal.svg" alt="Geopolítica News: abrir canal" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/BotTelegram"><img src="./assets/buttons/geopolitica-codigo.svg" alt="Geopolítica News: ver código" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/claudinho-widget#readme"><img src="./assets/buttons/claudinho-demo.svg" alt="Claudinho: ver demo" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/claudinho-widget"><img src="./assets/buttons/claudinho-codigo.svg" alt="Claudinho: ver código" width="16.6%"></a>
 </p>
+<p align="center">
+  <img src="./assets/cards/hidrata.svg" alt="Hidrata: app de iPhone que convierte beber agua en un juego, con rachas, puntos, tienda y widgets con botón de un toque" width="33.3%"><img src="./assets/cards/acessibilidade.svg" alt="Acessibilidade no Bairro: mapa colaborativo de accesibilidad de los lugares del barrio; trabajo como full stack y coordino al equipo de 4" width="33.3%">
+</p>
+<p align="center">
+  <a href="https://github.com/AlmeidaSNicolas/hidrata"><img src="./assets/buttons/hidrata-codigo.svg" alt="Hidrata: ver código" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/hidrata#readme"><img src="./assets/buttons/hidrata-capturas.svg" alt="Hidrata: ver capturas" width="16.6%"></a><a href="https://github.com/acessibilidade-no-bairro/acessibilidade-no-bairro"><img src="./assets/buttons/acessibilidade-codigo.svg" alt="Acessibilidade no Bairro: ver código" width="16.6%"></a><a href="https://github.com/acessibilidade-no-bairro"><img src="./assets/buttons/acessibilidade-org.svg" alt="Acessibilidade no Bairro: ver organización" width="16.6%"></a>
+</p>
 
 <details>
 <summary><b>English version</b></summary>
@@ -58,5 +64,7 @@
 - **[PortfolioSync API](https://github.com/AlmeidaSNicolas/portfoliosync-api):** Spring Boot API that keeps [my portfolio](https://nicolas-almeida.vercel.app) in sync with GitHub through signed, idempotent webhooks.
 - **[Geopolitics News Bot](https://github.com/AlmeidaSNicolas/BotTelegram):** monitors 14 international outlets, filters for geopolitical relevance, translates with DeepL and posts alerts to a [public Telegram channel](https://t.me/geopoliticaNews).
 - **[Claudinho](https://github.com/AlmeidaSNicolas/claudinho-widget):** a chef in the Mac menu bar that shows, live, what Claude Code is doing and how much of the usage limit is gone.
+- **[Hidrata](https://github.com/AlmeidaSNicolas/hidrata):** an iPhone app (SwiftUI) that turns drinking water into a game: streaks, points, a shop for the Gotinha mascot, home and lock screen widgets with a one-tap bottle button.
+- **[Acessibilidade no Bairro](https://github.com/acessibilidade-no-bairro/acessibilidade-no-bairro):** a collaborative map of accessibility in neighbourhood places. I work as a full-stack developer and coordinate a team of 4.
 
 </details>
