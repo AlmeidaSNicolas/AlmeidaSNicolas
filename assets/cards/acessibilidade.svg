@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="228" viewBox="-12 0 424 228" role="img" aria-label="Acessibilidade no Bairro">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c1530"/><stop offset="0.6" stop-color="#0d1117"/></linearGradient></defs>
+<rect x="0.75" y="0.75" width="398.5" height="226.5" rx="20" fill="url(#g)" stroke="#30363d" stroke-width="1.5"/>
+<rect x="28" y="28" width="64" height="64" rx="16" fill="#A78BFA"/>
+<g transform="translate(44 44) scale(1.333)" fill="none" stroke="#0d1117"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="11" r="2" stroke-width="2"/></g>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="108" y="48" font-size="12" font-weight="600" letter-spacing="3" fill="#8b949e">TEAM · FULL STACK</text>
+<text x="108" y="74" font-size="22" font-weight="700" fill="#C4B0FF">Acessibilidade</text><text x="108" y="98" font-size="22" font-weight="700" fill="#C4B0FF">no Bairro</text>
+<text x="28" y="152" font-size="15" fill="#c9d1d9">Mapa colaborativo de accesibilidad de</text><text x="28" y="176" font-size="15" fill="#c9d1d9">los lugares del barrio. Trabajo como</text><text x="28" y="200" font-size="15" fill="#c9d1d9">full stack y coordino al equipo de 4.</text>
+</g>
+<line x1="28" y1="116" x2="372" y2="116" stroke="#30363d"/>
+</svg>
