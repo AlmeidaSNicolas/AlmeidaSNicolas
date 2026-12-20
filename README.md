@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/nicolas-almeida-/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Nicolas Almeida"></a>
-  <a href="https://nicolas-almeida.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-FF5470?style=for-the-badge&logo=vercel&logoColor=0d1117" alt="Portfolio de Nicolas Almeida"></a>
+  <a href="https://nicolasalmeida.is-a.dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-FF5470?style=for-the-badge&logo=vercel&logoColor=0d1117" alt="Portfolio de Nicolas Almeida"></a>
   <a href="https://www.youtube.com/@stackdoAlmeida" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/YouTube-CC0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Stack do Almeida en YouTube"></a>
 </p>
 
@@ -37,7 +37,7 @@
   <img src="./assets/cards/portfoliosync.svg" alt="PortfolioSync: API Spring Boot que mantiene mi portfolio sincronizado con GitHub vía webhooks" width="33.3%"><img src="./assets/cards/geopolitica.svg" alt="Geopolítica News: bot de Telegram con alertas geopolíticas traducidas" width="33.3%"><img src="./assets/cards/claudinho.svg" alt="Claudinho: app de macOS que muestra en vivo qué hace Claude Code" width="33.3%">
 </p>
 <p align="center">
-  <a href="https://github.com/AlmeidaSNicolas/portfoliosync-api"><img src="./assets/buttons/portfoliosync-codigo.svg" alt="PortfolioSync: ver código" width="16.6%"></a><a href="https://nicolas-almeida.vercel.app"><img src="./assets/buttons/portfoliosync-vivo.svg" alt="PortfolioSync: ver en vivo" width="16.6%"></a><a href="https://t.me/geopoliticaNews"><img src="./assets/buttons/geopolitica-canal.svg" alt="Geopolítica News: abrir canal" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/BotTelegram"><img src="./assets/buttons/geopolitica-codigo.svg" alt="Geopolítica News: ver código" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/claudinho-widget#readme"><img src="./assets/buttons/claudinho-demo.svg" alt="Claudinho: ver demo" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/claudinho-widget"><img src="./assets/buttons/claudinho-codigo.svg" alt="Claudinho: ver código" width="16.6%"></a>
+  <a href="https://github.com/AlmeidaSNicolas/portfoliosync-api"><img src="./assets/buttons/portfoliosync-codigo.svg" alt="PortfolioSync: ver código" width="16.6%"></a><a href="https://nicolasalmeida.is-a.dev"><img src="./assets/buttons/portfoliosync-vivo.svg" alt="PortfolioSync: ver en vivo" width="16.6%"></a><a href="https://t.me/geopoliticaNews"><img src="./assets/buttons/geopolitica-canal.svg" alt="Geopolítica News: abrir canal" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/BotTelegram"><img src="./assets/buttons/geopolitica-codigo.svg" alt="Geopolítica News: ver código" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/claudinho-widget#readme"><img src="./assets/buttons/claudinho-demo.svg" alt="Claudinho: ver demo" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/claudinho-widget"><img src="./assets/buttons/claudinho-codigo.svg" alt="Claudinho: ver código" width="16.6%"></a>
 </p>
 <p align="center">
   <img src="./assets/cards/hidrata.svg" alt="Hidrata: app de iPhone que convierte beber agua en un juego, con rachas, puntos, tienda y widgets con botón de un toque" width="33.3%"><img src="./assets/cards/acessibilidade.svg" alt="Acessibilidade no Bairro: mapa colaborativo de accesibilidad de los lugares del barrio; trabajo como full stack y coordino al equipo de 4" width="33.3%">
@@ -61,7 +61,7 @@
 
 ### Featured Projects
 
-- **[PortfolioSync API](https://github.com/AlmeidaSNicolas/portfoliosync-api):** Spring Boot API that keeps [my portfolio](https://nicolas-almeida.vercel.app) in sync with GitHub through signed, idempotent webhooks.
+- **[PortfolioSync API](https://github.com/AlmeidaSNicolas/portfoliosync-api):** Spring Boot API that keeps [my portfolio](https://nicolasalmeida.is-a.dev) in sync with GitHub through signed, idempotent webhooks.
 - **[Geopolitics News Bot](https://github.com/AlmeidaSNicolas/BotTelegram):** monitors 14 international outlets, filters for geopolitical relevance, translates with DeepL and posts alerts to a [public Telegram channel](https://t.me/geopoliticaNews).
 - **[Claudinho](https://github.com/AlmeidaSNicolas/claudinho-widget):** a chef in the Mac menu bar that shows, live, what Claude Code is doing and how much of the usage limit is gone.
 - **[Hidrata](https://github.com/AlmeidaSNicolas/hidrata):** an iPhone app (SwiftUI) that turns drinking water into a game: streaks, points, a shop for the Gotinha mascot, home and lock screen widgets with a one-tap bottle button.
