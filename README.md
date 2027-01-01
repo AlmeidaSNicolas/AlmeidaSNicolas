@@ -1,70 +1,86 @@
-<h1>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=48&duration=3000&pause=1500&color=FF5470&vCenter=true&width=600&height=70&lines=Nicolas+Almeida" alt="Nicolas Almeida">
-</h1>
+<p><img src="./assets/room/room.svg" alt="Nicolas Almeida. Night room by the sea in Laredo, with a small robot working on a laptop and one object for each project on the shelf" width="100%"></p>
 
----
+### Software Engineer. Backend & AI Systems.
 
-> **Backend Java · Spring Boot.** Creo soluciones que resuelven problemas reales. APIs REST con JPA, PostgreSQL, Flyway, tests y CI, tras 1,5 años de fullstack TypeScript. Trabajo AI-first con agentes de código y me dedico a mis proyectos personales y a crear contenido.
+Java and Spring Boot on the backend, LLMs where they help. Based in Laredo, Spain.
 
-<p>
-  <a href="https://www.linkedin.com/in/nicolas-almeida-/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Nicolas Almeida"></a>
-  <a href="https://nicolasalmeida.is-a.dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-FF5470?style=for-the-badge&logo=vercel&logoColor=0d1117" alt="Portfolio de Nicolas Almeida"></a>
-  <a href="https://www.youtube.com/@stackdoAlmeida" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/YouTube-CC0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Stack do Almeida en YouTube"></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/nicolas-almeida-/) · [Portfolio](https://nicolasalmeida.is-a.dev) · [YouTube](https://www.youtube.com/@stackdoAlmeida)
 
-<p>
-  <img src="https://img.shields.io/badge/Java_Backend-E76F00?style=flat-square&logo=openjdk&logoColor=0d1117" alt="Java Backend">
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=0d1117" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/AI--assisted_Development-D97757?style=flat-square&logo=claude&logoColor=0d1117" alt="AI-assisted Development">
-  <img src="https://img.shields.io/badge/Full--Stack_TS-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="Full-Stack TypeScript">
-</p>
+## What I've built
 
-## 🛠️ Languages & Tools
+<a href="https://github.com/AlmeidaSNicolas/portfoliosync-api"><img src="./assets/room/portfoliosync.svg" alt="" width="84" align="left"></a>
+**[PortfolioSync](https://github.com/AlmeidaSNicolas/portfoliosync-api)**<br>I push code, a signed webhook arrives and my portfolio updates itself. Live in production.<br>Java 21 · Spring Boot 4 · PostgreSQL · Flyway · Testcontainers
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,maven,docker,githubactions,git,github,idea,ts,react,swift,apple&perline=14" alt="Java, Spring, Hibernate, PostgreSQL, Maven, Docker, GitHub Actions, Git, GitHub, IntelliJ IDEA, TypeScript, React, Swift, macOS" width="100%">
-</p>
+<br clear="left">
 
-## 💼 Experience & Education
+<a href="https://github.com/acessibilidade-no-bairro/acessibilidade-no-bairro"><img src="./assets/room/acessibilidade.svg" alt="" width="84" align="left"></a>
+**[Acessibilidade no Bairro](https://github.com/acessibilidade-no-bairro/acessibilidade-no-bairro)**<br>Can I get in and use this place? A map that answers before you leave home. I lead the team of 4.<br>Java 21 · Spring Boot 4 · PostgreSQL · React · TypeScript
 
-<p>
-  <img src="./assets/experiencia.svg" alt="Fullstack Developer en Slever AI (12/2024 – 06/2026), automatización en UNIFAHE (2025) e Ingeniería de Software en Anhanguera (hasta 12/2028)" width="100%">
-</p>
+<br clear="left">
 
-## 🚀 Featured Projects
+<a href="https://github.com/AlmeidaSNicolas/job-hunter-public"><img src="./assets/room/job-hunter.svg" alt="" width="84" align="left"></a>
+**[Job Hunter](https://github.com/AlmeidaSNicolas/job-hunter-public)**<br>Reads 7 job sources, scores every offer and sends me only the new ones on Telegram.<br>Java 21 · No frameworks · Telegram
 
-<p align="center">
-  <img src="./assets/cards/portfoliosync.svg" alt="PortfolioSync: API Spring Boot que mantiene mi portfolio sincronizado con GitHub vía webhooks" width="33.3%"><img src="./assets/cards/geopolitica.svg" alt="Geopolítica News: bot de Telegram con alertas geopolíticas traducidas" width="33.3%"><img src="./assets/cards/claudinho.svg" alt="Claudinho: app de macOS que muestra en vivo qué hace Claude Code" width="33.3%">
-</p>
-<p align="center">
-  <a href="https://github.com/AlmeidaSNicolas/portfoliosync-api"><img src="./assets/buttons/portfoliosync-codigo.svg" alt="PortfolioSync: ver código" width="16.6%"></a><a href="https://nicolasalmeida.is-a.dev"><img src="./assets/buttons/portfoliosync-vivo.svg" alt="PortfolioSync: ver en vivo" width="16.6%"></a><a href="https://t.me/geopoliticaNews"><img src="./assets/buttons/geopolitica-canal.svg" alt="Geopolítica News: abrir canal" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/BotTelegram"><img src="./assets/buttons/geopolitica-codigo.svg" alt="Geopolítica News: ver código" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/claudinho-widget#readme"><img src="./assets/buttons/claudinho-demo.svg" alt="Claudinho: ver demo" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/claudinho-widget"><img src="./assets/buttons/claudinho-codigo.svg" alt="Claudinho: ver código" width="16.6%"></a>
-</p>
-<p align="center">
-  <img src="./assets/cards/hidrata.svg" alt="Hidrata: app de iPhone que convierte beber agua en un juego, con rachas, puntos, tienda y widgets con botón de un toque" width="33.3%"><img src="./assets/cards/acessibilidade.svg" alt="Acessibilidade no Bairro: mapa colaborativo de accesibilidad de los lugares del barrio; trabajo como full stack y coordino al equipo de 4" width="33.3%">
-</p>
-<p align="center">
-  <a href="https://github.com/AlmeidaSNicolas/hidrata"><img src="./assets/buttons/hidrata-codigo.svg" alt="Hidrata: ver código" width="16.6%"></a><a href="https://github.com/AlmeidaSNicolas/hidrata#readme"><img src="./assets/buttons/hidrata-capturas.svg" alt="Hidrata: ver capturas" width="16.6%"></a><a href="https://github.com/acessibilidade-no-bairro/acessibilidade-no-bairro"><img src="./assets/buttons/acessibilidade-codigo.svg" alt="Acessibilidade no Bairro: ver código" width="16.6%"></a><a href="https://github.com/acessibilidade-no-bairro"><img src="./assets/buttons/acessibilidade-org.svg" alt="Acessibilidade no Bairro: ver organización" width="16.6%"></a>
-</p>
+<br clear="left">
+
+<a href="https://github.com/AlmeidaSNicolas/BotTelegram"><img src="./assets/room/geopolitics.svg" alt="" width="84" align="left"></a>
+**[Geopolitics News](https://github.com/AlmeidaSNicolas/BotTelegram)**<br>Filters world news, translates it and posts it to a Telegram channel, with no one at the keyboard.<br>Java 17 · PostgreSQL · DeepL · GitHub Actions
+
+<br clear="left">
+
+<a href="https://github.com/AlmeidaSNicolas/claudinho-widget"><img src="./assets/room/claudinho.svg" alt="" width="84" align="left"></a>
+**[Claudinho](https://github.com/AlmeidaSNicolas/claudinho-widget)**<br>A chef in the Mac menu bar who shows what Claude Code is cooking and how much limit is left.<br>Swift · SwiftUI · WidgetKit
+
+<br clear="left">
+
+<a href="https://github.com/fhecout/mac-orbe"><img src="./assets/room/mac-orbe.svg" alt="" width="84" align="left"></a>
+**[Mac Orbe](https://github.com/fhecout/mac-orbe)**<br>Open source Mac app by Felipe Couto. I added automatic releases and the new version notice.<br>Swift · GitHub Actions
+
+<br clear="left">
+
+## What I work with
+
+**Backend**<br>
+`Java 17/21` `Spring Boot` `Spring Security` `Spring Data JPA` `Hibernate` `Bean Validation` `REST APIs` `Webhooks` `JWT` `OpenAPI/Swagger` `Node.js` `Express` `NestJS`
+
+**AI**<br>
+`LLM integration` `AI agent orchestration` `RAG` `Claude Code` `AI-assisted development`
+
+**Data**<br>
+`PostgreSQL` `Flyway` `MySQL` `SQL Server` `SQLite` `Data modeling`
+
+**Tests and delivery**<br>
+`JUnit 5` `Mockito` `WireMock` `Testcontainers` `Stress testing` `GitHub Actions` `CI/CD` `Docker` `Maven` `Postman`
+
+**Front end**<br>
+`TypeScript` `JavaScript` `React` `Next.js` `Microfrontends`
+
+**Automation**<br>
+`Python` `Telegram Bot API` `Google Workspace` `DeepL API` `Observability and alerts`
+
+**How I work**<br>
+`SOLID` `Clean Code` `Layered architecture` `Git` `Scrum` `Kanban` `Team coordination`
+
+## Experience
+
+- **Full Stack Developer, Slever AI** (12/2024 to 06/2026). TypeScript backends that connect LLMs to WhatsApp sales assistants, microfrontends and stress tests.
+- **Freelance Developer, UNIFAHE** (01/2025 to 04/2025). Automated student enrollment on top of legacy systems, 80% less time.
+- **Software Engineering, Anhanguera.** Degree in progress.
+- **[Claude Code in Action](https://verify.skilljar.com/c/s9sp27m92vi3)**, Anthropic Academy (07/2026).
 
 <details>
-<summary><b>English version</b></summary>
+<summary><b>Versión en español</b></summary>
 
-### About me
+<br>
 
-**Java Backend Developer · Spring Boot.** I build solutions that solve real problems. REST APIs with JPA, PostgreSQL, Flyway, tests and CI, after 1.5 years as a fullstack TypeScript developer. I work AI-first with coding agents and focus on my personal projects and creating content. Based in Laredo, Cantabria (Spain).
+**Software Engineer · Backend y sistemas de IA.** Desarrollo backends en Java y Spring Boot, y conecto LLMs a productos reales. Vivo en Laredo, España.
 
-### Experience & Education
+- **[PortfolioSync](https://github.com/AlmeidaSNicolas/portfoliosync-api):** API en Spring Boot que mantiene mi portfolio al día con GitHub. Cada push llega por un webhook firmado y se procesa una sola vez. En producción.
+- **[Acessibilidade no Bairro](https://github.com/acessibilidade-no-bairro/acessibilidade-no-bairro):** mapa colaborativo que responde a una pregunta: ¿puedo entrar y usar este lugar? Lidero el equipo de 4 y trabajo en la API y en la web.
+- **[Job Hunter](https://github.com/AlmeidaSNicolas/job-hunter-public):** busca ofertas Java en 7 fuentes, las puntúa y envía solo las nuevas a Telegram.
+- **[Geopolitics News](https://github.com/AlmeidaSNicolas/BotTelegram):** filtra noticias internacionales, las traduce y las publica en un [canal de Telegram](https://t.me/geopoliticaNews).
+- **[Claudinho](https://github.com/AlmeidaSNicolas/claudinho-widget):** un chef en la barra de menú del Mac que muestra qué hace Claude Code y cuánto límite de uso queda.
 
-- **Fullstack Developer, Slever AI** (12/2024 – 06/2026): LLM-powered backends, microfrontends and stress testing.
-- **Automation, UNIFAHE** (2025): made the enrollment process 80% faster.
-- **BSc in Software Engineering, Anhanguera** (until 12/2028).
-
-### Featured Projects
-
-- **[PortfolioSync API](https://github.com/AlmeidaSNicolas/portfoliosync-api):** Spring Boot API that keeps [my portfolio](https://nicolasalmeida.is-a.dev) in sync with GitHub through signed, idempotent webhooks.
-- **[Geopolitics News Bot](https://github.com/AlmeidaSNicolas/BotTelegram):** monitors 14 international outlets, filters for geopolitical relevance, translates with DeepL and posts alerts to a [public Telegram channel](https://t.me/geopoliticaNews).
-- **[Claudinho](https://github.com/AlmeidaSNicolas/claudinho-widget):** a chef in the Mac menu bar that shows, live, what Claude Code is doing and how much of the usage limit is gone.
-- **[Hidrata](https://github.com/AlmeidaSNicolas/hidrata):** an iPhone app (SwiftUI) that turns drinking water into a game: streaks, points, a shop for the Gotinha mascot, home and lock screen widgets with a one-tap bottle button.
-- **[Acessibilidade no Bairro](https://github.com/acessibilidade-no-bairro/acessibilidade-no-bairro):** a collaborative map of accessibility in neighbourhood places. I work as a full-stack developer and coordinate a team of 4.
+**Experiencia:** Full Stack Developer en Slever AI (12/2024 a 06/2026) y desarrollador freelance en UNIFAHE (01/2025 a 04/2025), donde automaticé la matrícula de alumnos con un 80 % menos de tiempo.
 
 </details>
